@@ -24,6 +24,9 @@ By contrast, a virtual machine (VM) runs a full-blown “guest” operating syst
 * docker --version
 * docker info
 
+
 # Adding docker to sudo list
+https://docs.docker.com/install/linux/linux-postinstall/#manage-docker-as-a-non-root-user
+
 * sudo groupadd docker
 * sudo usermod -aG docker $USER
