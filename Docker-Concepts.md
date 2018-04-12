@@ -30,3 +30,5 @@ https://docs.docker.com/install/linux/linux-postinstall/#manage-docker-as-a-non-
 
 * sudo groupadd docker
 * sudo usermod -aG docker $USER
+
+
