@@ -20,3 +20,7 @@ Userspace (FUSE) filesystem offering two main things:
 Overlay files for cpuinfo, meminfo, stat and uptime.
 A cgroupfs compatible tree allowing unprivileged writes.
 It's designed to workaround the shortcomings of procfs, sysfs and cgroupfs by exporting files which match what a system container user would expect.
+
+
+Docker Vs Linux Containers
+Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-containers-explained.html
