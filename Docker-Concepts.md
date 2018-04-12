@@ -21,11 +21,7 @@ By contrast, a virtual machine (VM) runs a full-blown “guest” operating syst
 
 # Docker Commands Reference: 
 docker ps (List of your running containers)
-
-
 docker --version
-
-
 docker info
 
 # Adding docker to sudo list
