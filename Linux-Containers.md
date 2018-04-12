@@ -8,6 +8,15 @@ Our main focus is system containers. That is, containers which offer an environm
 
 Ref: https://linuxcontainers.org/
 
+## LXC
+LXC is the well known set of tools, templates, library and language bindings. It's pretty low level, very flexible and covers just about every containment feature supported by the upstream kernel.
+LXC is production ready with LXC 1.0 getting 5 years of security updates and bugfixes (until April 2019).
 
+## LXD
+LXD is the new LXC experience. It offers a completely fresh and intuitive user experience with a single command line tool to manage your containers. Containers can be managed over the network in a transparent way through a REST API. It also works with large scale deployments by integrating with OpenStack.
 
-https://linuxcontainers.org/lxd/introduction/
+## LXCFS
+Userspace (FUSE) filesystem offering two main things:
+Overlay files for cpuinfo, meminfo, stat and uptime.
+A cgroupfs compatible tree allowing unprivileged writes.
+It's designed to workaround the shortcomings of procfs, sysfs and cgroupfs by exporting files which match what a system container user would expect.
