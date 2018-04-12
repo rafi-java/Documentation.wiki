@@ -20,10 +20,10 @@ A container runs natively on Linux and shares the kernel of the host machine wit
 By contrast, a virtual machine (VM) runs a full-blown “guest” operating system with virtual access to host resources through a hypervisor. In general, VMs provide an environment with more resources than most applications need.
 
 # Docker Commands Reference: 
-docker ps (List of your running containers)
-docker --version
-docker info
+* docker ps (List of your running containers)
+* docker --version
+* docker info
 
 # Adding docker to sudo list
-sudo groupadd docker
-sudo usermod -aG docker $USER
+* sudo groupadd docker
+* sudo usermod -aG docker $USER
