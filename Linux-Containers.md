@@ -33,3 +33,8 @@ In a large-scale system, running VMs would mean you are probably running many du
 
 Docker Vs Linux Containers
 Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-containers-explained.html
+
+## Container Operating Systems
+
+Container operating systems: Alpine Linux, CoreOS Container Linux, RancherOS, Red Hat Project Atomic, and VMware Photon OS
+
