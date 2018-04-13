@@ -1,3 +1,9 @@
+# Linux Containers 
+
+Linux containers are self-contained execution environments—with their own, isolated CPU, memory, block I/O, and network resources—that share the kernel of the host operating system. The result is something that feels like a virtual machine, but sheds all the weight and startup overhead of a guest operating system.
+
+Linux containers are Like FreeBSD Jails and Solaris Zones, 
+
 # Infrastructure for container projects
 
 linuxcontainers.org is the umbrella project behind LXC, LXD and LXCFS.
