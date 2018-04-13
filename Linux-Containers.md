@@ -27,6 +27,9 @@ Overlay files for cpuinfo, meminfo, stat and uptime.
 A cgroupfs compatible tree allowing unprivileged writes.
 It's designed to workaround the shortcomings of procfs, sysfs and cgroupfs by exporting files which match what a system container user would expect.
 
+## Containers Vs Virtual Machines
+
+In a large-scale system, running VMs would mean you are probably running many duplicate instances of the same OS and many redundant boot volumes. Because containers are more streamlined and lightweight compared to VMs, you may be able to run six to eight times as many containers as VMs on the same hardware.
 
 Docker Vs Linux Containers
 Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-containers-explained.html
