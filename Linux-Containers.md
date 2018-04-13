@@ -35,6 +35,7 @@ Docker Vs Linux Containers
 Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-containers-explained.html
 
 ## Container Operating Systems
-
 Container operating systems: Alpine Linux, CoreOS Container Linux, RancherOS, Red Hat Project Atomic, and VMware Photon OS
 
+## Container Internals 
+To understand containers, we have to start with Linux cgroups and namespaces, the Linux kernel features that create the walls between containers and other processes running on the host. Linux namespaces, originally developed by IBM, wrap a set of system resources and present them to a process to make it look like they are dedicated to that process.
