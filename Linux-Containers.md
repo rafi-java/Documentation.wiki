@@ -37,5 +37,12 @@ Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-contai
 ## Container Operating Systems
 Container operating systems: Alpine Linux, CoreOS Container Linux, RancherOS, Red Hat Project Atomic, and VMware Photon OS
 
-## Container Internals 
-To understand containers, we have to start with Linux cgroups and namespaces, the Linux kernel features that create the walls between containers and other processes running on the host. Linux namespaces, originally developed by IBM, wrap a set of system resources and present them to a process to make it look like they are dedicated to that process.
+## Container Internals  - Linux cgroups & namespaces
+The Linux kernel features that create the walls between containers and other processes running on the host. 
+Namespaces deal with resource isolation for a single process, while cgroups manage resources for a group of processes.
+
+Linux namespaces, originally developed by IBM, wrap a set of system resources and present them to a process to make it look like they are dedicated to that process.
+
+Linux cgroups, originally developed by Google, govern the isolation and usage of system resources, such as CPU and memory, for a group of processes. For example, if you have an application that takes up a lot of CPU cycles and memory, such as a scientific computing application, you can put the application in a cgroup to limit its CPU and memory usage.
+
+![VM/Containers](https://images.idgesg.net/images/article/2017/06/virtualmachines-vs-containers-100727624-large.jpg)
