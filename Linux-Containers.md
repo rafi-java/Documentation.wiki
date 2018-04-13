@@ -31,6 +31,8 @@ It's designed to workaround the shortcomings of procfs, sysfs and cgroupfs by ex
 
 In a large-scale system, running VMs would mean you are probably running many duplicate instances of the same OS and many redundant boot volumes. Because containers are more streamlined and lightweight compared to VMs, you may be able to run six to eight times as many containers as VMs on the same hardware.
 
+![VM/Containers](https://images.idgesg.net/images/article/2017/06/virtualmachines-vs-containers-100727624-large.jpg)
+
 Docker Vs Linux Containers
 Ref: https://www.infoworld.com/article/3204171/linux/what-is-docker-linux-containers-explained.html
 
@@ -44,5 +46,3 @@ Namespaces deal with resource isolation for a single process, while cgroups mana
 Linux namespaces, originally developed by IBM, wrap a set of system resources and present them to a process to make it look like they are dedicated to that process.
 
 Linux cgroups, originally developed by Google, govern the isolation and usage of system resources, such as CPU and memory, for a group of processes. For example, if you have an application that takes up a lot of CPU cycles and memory, such as a scientific computing application, you can put the application in a cgroup to limit its CPU and memory usage.
-
-![VM/Containers](https://images.idgesg.net/images/article/2017/06/virtualmachines-vs-containers-100727624-large.jpg)
