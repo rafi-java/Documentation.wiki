@@ -4,6 +4,8 @@ Linux containers are self-contained execution environments—with their own, iso
 
 Linux containers are Like FreeBSD Jails and Solaris Zones, 
 
+It is a Linux operating system level virtualization method for running multiple isolated Linux systems on a single host. Namespaces and cgroups make it possible.
+
 # Infrastructure for container projects
 
 linuxcontainers.org is the umbrella project behind LXC, LXD and LXCFS.
